@@ -32,7 +32,6 @@
     font-weight: 300;
     min-height: 100vh;
     overflow-x: hidden;
-    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Ctext y='20' font-size='18'%3E💋%3C/text%3E%3C/svg%3E") 12 12, auto;
   }
 
   /* FLOATING HEARTS BG */
@@ -181,7 +180,7 @@
     -webkit-backdrop-filter: blur(12px);
     backdrop-filter: blur(12px);
   }
-  
+ 
   /* QUESTIONNAIRE WRAPPER */
   .questionnaire {
     position: relative;
@@ -287,7 +286,7 @@
   .question-card:nth-child(8)  { animation-delay: 0.4s; }
   .question-card:nth-child(9)  { animation-delay: 0.45s; }
   .question-card:nth-child(10) { animation-delay: 0.5s; }
-  
+ 
   .q-header {
     display: flex;
     align-items: center;
@@ -479,6 +478,11 @@
     margin-top: 2.5rem;
     text-align: center;
   }
+  @media (max-width: 768px) {
+    .submit-section {
+      margin-top: -2rem; !important;
+    }
+  }
   .submit-btn {
     display: inline-flex;
     align-items: center;
@@ -583,17 +587,16 @@
 
 <header class="site-header">
   <div class="header-badge">For Good </div>
-  
-  <div class="brand">Cupid's Encore </div>
-  <div class="tagline_pink">The Après Valentine's Event</div>
+ 
+  <div class="brand">Ready To Meet Your Match?</div>
   <div class="tagline"> 14 questions for Oxbridge and Ivy League single alumni.  </div>
-  <div class="tagline"> <strong> Ready to meet your match? </strong> </div>
-  
+
+ 
 </header>
 
 <div class="progress-container">
   <div class="progress-meta">
-    <span class="progress-label">Your love profile</span>
+    <span class="progress-label">Your profile</span>
     <span class="progress-emoji" id="progress-emoji">🤍</span>
   </div>
   <div class="progress-bar">
@@ -604,7 +607,6 @@
 <div class="questionnaire" id="questionnaire-form">
 
   <div class="intro-card">
-    <span class="intro-icon">💌</span>
     <h2>Let's get <em>personal</em>, shall we?</h2>
     <p>No fluff, — just <strong>14 science-backed questions</strong> designed to figure out what makes you tick (and who you'd tick with).  Answer honestly. Your match could be doing this right now too. 👀</p>
   </div>
@@ -635,8 +637,8 @@
     <div class="question-text"> After a week of back-to back people, your idea of a perfect Friday is?</div>
     <div class="question-science">Introversion/extraversion (Costa & McCrae, 1992) isn't about being shy — it's about where you get your energy. Partners with wildly different social needs often end up resenting each other's weekends.</div>
     <div class="options">
-      <label class="option-label"><input type="radio" name="q1" value="a"><span class="option-emoji">🛁</span><span class="option-text">Candles, silence, possibly a bath. No one is allowed in.</span></label>
-      <label class="option-label"><input type="radio" name="q1" value="b"><span class="option-emoji">🍷</span><span class="option-text">Dinner with two or three people I actually like</span></label>
+      <label class="option-label"><input type="radio" name="q1" value="a"><span class="option-emoji">📺</span><span class="option-text">A quiet night-in</span></label>
+      <label class="option-label"><input type="radio" name="q1" value="b"><span class="option-emoji">🍷</span><span class="option-text">Drinks/dinner with two or three people I actually like</span></label>
       <label class="option-label"><input type="radio" name="q1" value="c"><span class="option-emoji">🎲</span><span class="option-text">Depends entirely on my mood, honestly</span></label>
       <label class="option-label"><input type="radio" name="q1" value="d"><span class="option-emoji">🎉</span><span class="option-text">A packed room - and someone new to talk to!</span></label>
     </div>
@@ -647,7 +649,7 @@
       <span class="q-number">02</span>
       <span class="q-science-tag">Compatibility</span>
     </div>
-    <div class="question-text">Your dream evening in with a partner involves…</div>
+    <div class="question-text">Your relaxed evening in with a partner involves…</div>
     <div class="question-science"> Aron et al. (2000) demonstrated that "self-expansion" — growing through a partner — is one of the key drivers of sustained attraction. Shared intellectual curiosity predicts this better than almost any other trait.</div>
     <div class="options">
       <label class="option-label"><input type="radio" name="q2" value="a"><span class="option-emoji">📚</span><span class="option-text">Reading in the same room - separate books, same vibe</span></label>
@@ -754,7 +756,7 @@
       <label class="option-label"><input type="radio" name="q8" value="e"><span class="option-emoji">🙅</span><span class="option-text">Definitely not — and I'm very at peace with that</span></label>
     </div>
   </div>
-  
+ 
   <!-- Q9 -->
   <div class="question-card">
     <div class="q-header">
@@ -774,7 +776,7 @@
     <div class="question-text">How much of a "yes, and?" person are you in life?</div>
     <div class="question-science">Openness to Experience (Big Five) predicts whether two people grow in the same direction over time. High-openness and low-openness partners often look like different species by year five.</div>
     <div class="scale-container">
-      <div class="scale-labels"><span>🏡 <em>Routine is my love language</em></span> <span>|</span>  <span> <em>Said yes before you finished</em> 🌍</span></div>
+      <div class="scale-labels"><span>🏡 <em>Routine is my love language</em></span> <span>|</span>  <span> <em>Give-it-a-go kind of person</em> 🌍</span></div>
       <div class="scale-options">
         <div class="scale-option"><input type="radio" name="q10" id="q10-1" value="1"><label for="q10-1">1</label></div>
         <div class="scale-option"><input type="radio" name="q10" id="q10-2" value="2"><label for="q10-2">2</label></div>
@@ -836,7 +838,7 @@
       <span class="q-science-tag">Sexual Compatabilty</span>
     </div>
     <div class="question-text">If you were a cocktail, which one would you be?</div>
-    <div class="question-science">Litzinger & Gordon (2005) found that sexual satisfaction and emotional closeness are reciprocally linked - and that couples who openly discuss their needs report dramatically higher long-term intimacy scores.  ) </div>
+    <div class="question-science"> You'll have to read between the lines here ... </div>
     <div class="options">
       <label class="option-label"><input type="radio" name="q14" value="a"><span class="option-emoji">🫣</span><span class="option-text">Demure</span></label>
       <label class="option-label"><input type="radio" name="q14" value="b"><span class="option-emoji">😉</span><span class="option-text">Flirtini</span></label>
@@ -852,7 +854,7 @@
     <button class="submit-btn" onclick="handleSubmit()">
       <span>💘 Find My Match</span>
     </button>
-    <div class="footer-legal">Thank you for your interest in "Cupid's Encore - The Après Valentines Event"! 
+    <div class="footer-legal">Thank you for your interest in "Cupid's Encore - The Après Valentines Event"!
 
 This information will be used exclusively to help identify potential “matches”.
 
@@ -942,14 +944,8 @@ By submitting this form, you acknowledge and agree to have your data processed s
       updateProgress();
       // Mini heart burst on selection
       const label = input.closest('.option-label') || input.closest('.scale-option');
-      if (label) {
-        const burst = document.createElement('span');
-        burst.textContent = '💗';
-        burst.style.cssText = `position:absolute;right:10px;top:50%;transform:translateY(-50%);font-size:0.9rem;animation:fadeOut 0.6s forwards;pointer-events:none;`;
-        label.style.position = 'relative';
-        label.appendChild(burst);
-        setTimeout(() => burst.remove(), 600);
-      }
+      //the little heart on click. let's remove it here. 
+      
     });
   });
 
@@ -961,7 +957,7 @@ By submitting this form, you acknowledge and agree to have your data processed s
   function handleSubmit() {
     //first we need to clear any errors...
     deleteErrors();
-    
+   
     const unanswered = [];
     for (let i = 1; i <= totalQuestions; i++) {
       if (!document.querySelector(`input[name="q${i}"]:checked`)) {
@@ -999,7 +995,7 @@ By submitting this form, you acknowledge and agree to have your data processed s
 
     var failed = false;
     const emptyFields = [];
-    
+   
     if (!email) emptyFields.push('email');
     if (!firstName) emptyFields.push('firstName');
     if (!lastName) emptyFields.push('lastName');
@@ -1045,7 +1041,7 @@ By submitting this form, you acknowledge and agree to have your data processed s
       const selected = document.querySelector(`input[name="q${i}"]:checked`);
        if (selected) {
         // Find the option-text span within the same label
-        const optionText = selected.closest('.option-label')?.querySelector('.option-text')?.textContent 
+        const optionText = selected.closest('.option-label')?.querySelector('.option-text')?.textContent
                         || selected.value;
         answers.push(optionText);
       } else if ( document.querySelector(`input[name="q${i}"]`).type === 'text' ){
@@ -1054,7 +1050,7 @@ By submitting this form, you acknowledge and agree to have your data processed s
         answers.push('Not answered');
       }
     }
-    
+   
     // Send to Google Sheets
     fetch('https://script.google.com/macros/s/AKfycbzGdjswOXEUjk8MPBaDGiq2JOI9AUhSOIwNT1xZur4wccfZTjnkWQkkJ1NQ-7WkSUgc/exec', {
       method: 'POST',
